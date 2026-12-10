@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>Suseong Lee</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<main id="main">
+  <h1 class="slogan"><span>From body</span><span>to surface.</span></h1>
+
+  <nav class="icons" aria-label="메뉴">
+    <a href="#about" aria-label="About" title="About"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21.5c0-5 3.4-7.5 8-7.5s8 2.5 8 7.5"/></svg></a>
+    <a href="#contact" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></a>
+  </nav>
+
+  <!-- 다이얼과 미리보기 안쪽은 main.js가 채운다 -->
+  <!-- v16 · 폰: 가운데 카드 + 아래 다이얼 고르기 -->
+  <a class="m-card" id="mCard" href="#"><div class="m-img"></div><div class="m-txt"><span class="m-n"></span><b></b><p></p></div></a>
+  <div class="m-tabs" id="mTabs"><button type="button" data-t="project" class="on">Projects</button><button type="button" data-t="research">Research</button></div>
+  <section class="side left"  id="side-project"></section>
+  <section class="side right" id="side-research"></section>
+</main>
+
+<div class="overlay" id="overlay" hidden>
+  <article class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" tabindex="-1"></article>
+</div>
+<script src="content.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
