@@ -28,7 +28,7 @@
   .badge.on { display: block; }
 
   /* 접는 법 가로 넘김 */
-  .fold { background: #141414; padding: calc(96 * var(--u)) 0; }
+  .fold { background: #0d0d0d; padding: calc(96 * var(--u)) 0; }
   .fold .title { margin-bottom: calc(36 * var(--u)); }
   .carousel { display: flex; gap: calc(12 * var(--u)); overflow-x: auto; scroll-snap-type: x mandatory;
               padding: 0 calc(60 * var(--u)); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -61,7 +61,7 @@
 
   <section id="top">
     <img src="img/02_hero_image.jpg" alt="앙부일구 인센스 홀더" width="1170" height="1440">
-    <img src="img/03_hero_text.png" alt="12 hours, folded in paper. 앙부일구 인센스 홀더" width="1170" height="792">
+    <img src="img/03_hero_text.png" alt="12 hours, folded in paper. 앙부일구 인센스 홀더" width="1170" height="849">
   </section>
 
   <section>
@@ -72,31 +72,36 @@
     <a class="hit" href="#details" aria-label="Details" style="left:75%;top:0;width:25%;height:100%"></a>
   </section>
 
-  <section><img src="img/05_story.png" alt="STORY — 해 그림자로 시간을 읽던 앙부일구" width="1170" height="1566" loading="lazy"></section>
+  <section>
+    <img src="img/05a_brand.png" alt="BRAND — 한국의 시간 속에 남겨진 멋을 오늘의 취향으로. Time Collect(TCT)는 한국의 시간 속 사물과 이미지를 모아 오늘의 일상으로 옮기는 라이프스타일 브랜드입니다." width="1170" height="1419" loading="lazy">
+    <img src="img/05b_brand_mark.png" alt="TCT 모노그램과 심볼" width="1170" height="450" loading="lazy">
+  </section>
+
+  <section><img src="img/05_story.png" alt="STORY — 해 그림자로 시간을 읽던 앙부일구" width="1170" height="1574" loading="lazy"></section>
 
   <section id="dawn">
-    <img src="img/06_dawn.jpg" alt="01 Dawn 새벽 — 삼각 홀더" width="1170" height="4367" loading="lazy">
+    <img src="img/06_dawn.jpg" alt="01 Dawn 새벽 — 삼각 홀더" width="1170" height="4374" loading="lazy">
     <button class="hit add" data-name="Dawn" aria-label="Dawn 담기"
-      style="left:calc(108*var(--u));top:calc(877*var(--u));width:calc(174*var(--u));height:calc(48*var(--u))"></button>
+      style="left:calc(108*var(--u));top:calc(880*var(--u));width:calc(174*var(--u));height:calc(48*var(--u))"></button>
   </section>
 
   <section id="day">
-    <img src="img/07_day.jpg" alt="02 Day 낮 — 원형 홀더" width="1170" height="4841" loading="lazy">
+    <img src="img/07_day.jpg" alt="02 Day 낮 — 원형 홀더" width="1170" height="4849" loading="lazy">
     <button class="hit add" data-name="Day" aria-label="Day 담기"
-      style="left:calc(113*var(--u));top:calc(927*var(--u));width:calc(164*var(--u));height:calc(48*var(--u))"></button>
+      style="left:calc(113*var(--u));top:calc(930*var(--u));width:calc(164*var(--u));height:calc(48*var(--u))"></button>
   </section>
 
   <section id="night">
-    <img src="img/08_night.jpg" alt="03 Night 밤 — 사각 홀더" width="1170" height="4841" loading="lazy">
+    <img src="img/08_night.jpg" alt="03 Night 밤 — 사각 홀더" width="1170" height="4877" loading="lazy">
     <button class="hit add" data-name="Night" aria-label="Night 담기"
-      style="left:calc(108*var(--u));top:calc(927*var(--u));width:calc(174*var(--u));height:calc(48*var(--u))"></button>
+      style="left:calc(108*var(--u));top:calc(939*var(--u));width:calc(174*var(--u));height:calc(48*var(--u))"></button>
   </section>
 
-  <section><img src="img/09_glance.png" alt="AT A GLANCE — 세 개의 시간, 한눈에." width="1170" height="1523" loading="lazy"></section>
-  <section><img src="img/10_detail.jpg" alt="DETAIL — 향이 꽂히는 자리가 곧 해시계의 중심입니다." width="1170" height="3565" loading="lazy"></section>
+  <section><img src="img/09_glance.png" alt="AT A GLANCE — 세 개의 시간, 한눈에." width="1170" height="1715" loading="lazy"></section>
+  <section><img src="img/10_detail.jpg" alt="DETAIL — 향이 꽂히는 자리가 곧 해시계의 중심입니다." width="1170" height="3573" loading="lazy"></section>
 
   <section class="fold">
-    <img class="title" src="img/11_fold_title.png" alt="HOW TO FOLD — 네 번 접으면, 하루가 완성됩니다." width="1170" height="273" loading="lazy">
+    <img class="title" src="img/11_fold_title.png" alt="HOW TO FOLD — 네 번 접으면, 하루가 완성됩니다." width="1170" height="47" loading="lazy">
     <div class="carousel">
       <img src="img/11_fold_card1.png" alt="01 Dawn 접는 법" width="810" height="1036" loading="lazy">
       <img src="img/11_fold_card2.png" alt="02 Day 접는 법" width="810" height="1036" loading="lazy">
@@ -105,10 +110,10 @@
     <img class="hint" src="img/11_fold_hint.png" alt="옆으로 넘겨 보기" width="1170" height="41" loading="lazy">
   </section>
 
-  <section><img src="img/12_package.jpg" alt="PACKAGE — 받는 순간부터 접는 시간까지." width="1170" height="2460" loading="lazy"></section>
-  <section id="details"><img src="img/13_spec.png" alt="DETAILS — 사이즈·소재·구성·주의" width="1170" height="936" loading="lazy"></section>
+  <section><img src="img/12_package.jpg" alt="PACKAGE — 받는 순간부터 접는 시간까지." width="1170" height="2220" loading="lazy"></section>
+  <section id="details"><img src="img/13_spec.png" alt="DETAILS — 사이즈·소재·구성·주의" width="1170" height="666" loading="lazy"></section>
   <section><img src="img/14_info.png" alt="배송 안내 · 교환/환불 · 리뷰" width="1170" height="720" loading="lazy"></section>
-  <section><img src="img/15_footer.png" alt="Time Collect — 한국의 시간을 모으다." width="1170" height="587" loading="lazy"></section>
+  <section><img src="img/15_footer.png" alt="Time Collect — 한국의 시간을 모으다." width="1170" height="492" loading="lazy"></section>
 </div>
 
 <div class="buybar">
@@ -116,6 +121,8 @@
     <img src="img/16_buybar.png" alt="3종 세트 · 구매하기" width="1170" height="264">
     <button class="hit" id="buyBtn" aria-label="구매하기"
       style="left:calc(200*var(--u));top:calc(11*var(--u));width:calc(174*var(--u));height:calc(48*var(--u))"></button>
+    <button class="hit" id="setBtn" aria-label="3종 세트 담기"
+      style="left:calc(16*var(--u));top:calc(11*var(--u));width:calc(176*var(--u));height:calc(48*var(--u))"></button>
   </div>
 </div>
 
@@ -129,6 +136,9 @@
     n++; badge.textContent = n; badge.classList.add('on'); say(b.dataset.name + ' 홀더를 담았어요');
   }));
   document.getElementById('cartBtn').addEventListener('click', () => say(n ? '장바구니에 ' + n + '개가 담겨 있어요' : '장바구니가 비어 있어요'));
+  document.getElementById('setBtn').addEventListener('click', () => {
+    n += 3; badge.textContent = n; badge.classList.add('on'); say('3종 세트(Dawn · Day · Night)를 담았어요');
+  });
   document.getElementById('buyBtn').addEventListener('click', () => say('전시용 데모 페이지예요 — 실제 결제는 되지 않아요'));
 </script>
 </body>
